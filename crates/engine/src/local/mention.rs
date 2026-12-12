@@ -12,7 +12,7 @@ pub const RESULT_LIMIT: usize = 18;
 /// 地点匹配去重表最多记录 exact 和 prefix 两组候选。
 const PLACE_MATCH_CAPACITY: usize = RESULT_LIMIT * 2;
 /// Entries kept from a host list, as many as one dictionary import takes; the rest are ignored.
-pub const LIST_LIMIT: usize = 1000;
+pub const LIST_LIMIT: usize = 10000;
 pub const KEY_LIMIT: usize = 64;
 // 常见的主机列表很短时直接扫描此前有效文本，避免创建临时哈希表。
 const SMALL_MENTION_TABLE: usize = 64;
