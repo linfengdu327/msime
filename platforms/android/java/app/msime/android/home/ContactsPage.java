@@ -89,7 +89,7 @@ public final class ContactsPage extends ReloadingDetailPage {
                 ContactsContract.CommonDataKinds.Phone.CONTENT_URI, projection, null, null,
                 ContactsContract.CommonDataKinds.Phone.DISPLAY_NAME + " COLLATE LOCALIZED")) {
             if (cursor == null) return List.of();
-            while (cursor.moveToNext() && values.size() < 1000) {
+            while (cursor.moveToNext() && values.size() < 10000) {
                 String name = cursor.getString(0);
                 String number = cursor.getString(1);
                 if (name == null || name.isBlank()) continue;
