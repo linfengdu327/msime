@@ -10,13 +10,13 @@ use std::fs;
 use std::path::{Path, PathBuf};
 
 /// Entries in the list: the Engine keeps no more.
-pub const MAX_ENTRIES: usize = 1_000;
+pub const MAX_ENTRIES: usize = 10_000;
 /// A name, in UTF-16 units: the Windows candidate pipe's text field.
 pub const MAX_TEXT_UTF16: usize = 199;
 /// A key, in bytes.
 pub const MAX_KEY_BYTES: usize = 64;
 /// The document. A full list of the longest names stays well inside.
-pub const MAX_DOCUMENT_BYTES: u64 = 1024 * 1024;
+pub const MAX_DOCUMENT_BYTES: u64 = 16 * 1024 * 1024;
 
 const FORMAT_VERSION: u32 = 1;
 const DOCUMENT: &str = "mentions.json";
